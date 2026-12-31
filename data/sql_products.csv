@@ -1,0 +1,21 @@
+ProductID,ProductName,Category,UnitPrice,UnitCost
+P001,Laptop 14in,Electronics,1250.0,900.0
+P002,Laptop 15in,Electronics,1450.0,1050.0
+P003,Tablet 10in,Electronics,520.0,360.0
+P004,Smartphone,Electronics,890.0,640.0
+P005,Bluetooth Speaker,Electronics,120.0,70.0
+P006,Office Chair,Furniture,210.0,120.0
+P007,Standing Desk,Furniture,480.0,290.0
+P008,Bookshelf,Furniture,160.0,95.0
+P009,Filing Cabinet,Furniture,140.0,80.0
+P010,Wireless Mouse,Accessories,35.0,15.0
+P011,Mechanical Keyboard,Accessories,95.0,52.0
+P012,USB-C Hub,Accessories,60.0,28.0
+P013,Webcam HD,Accessories,75.0,38.0
+P014,Headset,Accessories,85.0,44.0
+P015,A4 Paper Ream,Office Supplies,9.0,5.0
+P016,Printer Ink Set,Office Supplies,55.0,30.0
+P017,Desk Organizer,Office Supplies,22.0,11.0
+P018,Stapler Pro,Office Supplies,14.0,7.0
+P019,Whiteboard,Office Supplies,65.0,38.0
+P020,Notebook Pack,Office Supplies,12.0,6.0

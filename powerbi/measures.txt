@@ -1,0 +1,80 @@
+Revenue: Line revenue after discount. Blank when the ProductID has no match.
+-- Revenue = orders[Quantity] * RELATED(products[UnitPrice]) * (1 - orders[Discount])
+
+Cost: Line cost based on the product unit cost. Blank for unmatched products.
+-- Cost = orders[Quantity] * RELATED(products[UnitCost])
+
+Net Revenue: Revenue of delivered orders with a positive quantity
+-- Net Revenue = CALCULATE(SUM(orders[Revenue]), orders[Status] = "Delivered", orders[Quantity] > 0)
+
+Net Profit: Net Revenue minus the cost of the same orders.
+-- Net Profit = [Net Revenue] - CALCULATE(SUM(orders[Cost]),
+        	orders[Status] = "Delivered",
+        	orders[Quantity] > 0)
+
+Margin %: Net Profit as a share of Net Revenue.
+-- Margin % = DIVIDE([Net Profit], [Net Revenue])
+
+Counted Orders: Orders that are not cancelled (delivered + returned)
+-- Counted Orders = CALCULATE(COUNTROWS(orders),
+    		orders[Status] <> "Cancelled",
+    		orders[Quantity] > 0,
+    		NOT ISBLANK(orders[Revenue]))
+
+Returned Orders: Counted orders with status Returned.
+-- Returned Orders = CALCULATE(COUNTROWS(orders),
+    		orders[Status] = "Returned",
+    		orders[Quantity] > 0,
+    		NOT ISBLANK(orders[Revenue]))
+
+Return Rate: Share of counted orders that were returned.
+-- Return Rate = DIVIDE([Returned Orders], [Counted Orders])
+
+Target: Monthly revenue target
+-- Target = SUM(targets[RevenueTarget])
+
+Achievement %: Net Revenue as a share of target.
+-- Achievement % = DIVIDE([Net Revenue], [Target])
+
+MoM Growth %: Change in Net Revenue versus the previous month.
+-- MoM Growth % = VAR Prev = CALCULATE([Net Revenue], DATEADD('Date'[Date], -1, MONTH))
+		RETURN IF(ISBLANK([Net Revenue]),
+        	BLANK(),
+        	DIVIDE([Net Revenue] - Prev, Prev))
+
+Share of Net Revenue: Each category's share of the total.
+-- Share of Net Revenue = DIVIDE([Net Revenue], CALCULATE([Net Revenue], ALL(products[Category])))
+
+
+Net Revenue YTD: Cumulative Net Revenue from January.
+-- Net Revenue YTD = IF(ISBLANK([Net Revenue]),
+    			BLANK(),
+    			TOTALYTD([Net Revenue], 'Date'[Date]))
+
+Product Rank: Rank of each product by Net Revenue (1 = highest).
+-- Product Rank = IF(ISBLANK([Net Revenue]),
+    		BLANK(),
+    		RANKX(ALL(products[ProductName]), [Net Revenue]))
+
+Target Status: Label for each month.
+-- Target Status = IF(ISBLANK([Achievement %]),
+     		BLANK(),
+    		SWITCH(TRUE(),
+        	[Achievement %] >= 1,   "Met",
+       	 	[Achievement %] >= 0.8, "Close", "Far"))
+
+Delivered Orders: number of delivered, priced orders (used on the Customer Detail page).
+-- Delivered Orders = CALCULATE(COUNTROWS(orders),
+    		orders[Status] = "Delivered",
+    		orders[Quantity] > 0,
+    		NOT ISBLANK(orders[Revenue]))
+
+Summary Title: Text for a visual title that changes with the slicers.
+-- Summary Title = "Net Revenue " & FORMAT([Net Revenue], "$#,##0", "en-US")
+    		& " | " & FORMAT([Margin %], "0.0%", "en-US") & " margin"
+
+Date Table: One row per day of 2026, with month helper columns.
+-- Date = ADDCOLUMNS(CALENDAR(DATE(2026,1,1), DATE(2026,12,31)),
+    	"MonthStart", DATE(YEAR([Date]), MONTH([Date]), 1),
+    	"MonthName", FORMAT([Date], "mmm"),
+    	"MonthNum", MONTH([Date]))

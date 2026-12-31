@@ -1,0 +1,61 @@
+CustomerID,CustomerName,Region,Segment,JoinDate
+C001,Dina Raj,North,Consumer,2025-10-20
+C002,Rizal Aminah,West,Home Office,2025-08-08
+C003,Aisha Chew,North,Consumer,2025-05-27
+C004,Dina Lau,North,Home Office,2025-08-22
+C005,Kumar Ong,West,Corporate,2025-06-12
+C006,Marcus Koh,North,Home Office,2025-06-03
+C007,Rizal Ahmad,East,Corporate,2025-08-05
+C008,Siti Lee,North,Home Office,2025-06-12
+C009,Oscar Aminah,North,Corporate,2025-10-18
+C010,Priya Abdullah,West,Home Office,2025-10-16
+C011,Marcus Koh,East,Corporate,2025-10-16
+C012,Queenie Koh,North,Home Office,2025-04-25
+C013,Eli Lim,North,Home Office,2025-10-14
+C014,Priya Tan,West,Consumer,2025-02-21
+C015,Oscar Nair,East,Home Office,2025-07-22
+C016,Jasmine Ahmad,West,Corporate,2025-07-07
+C017,Jasmine Yusof,North,Consumer,2025-03-21
+C018,Tan Lau,West,Corporate,2025-04-09
+C019,Priya Lau,West,Corporate,2025-09-22
+C020,Ben Lee,East,Corporate,2025-02-15
+C021,Queenie Yusof,West,Consumer,2025-07-27
+C022,Priya Wong,East,Corporate,2025-06-04
+C023,Gary Aminah,South,Corporate,2025-01-03
+C024,Aisha Lau,North,Home Office,2025-04-08
+C025,Dina Chew,North,Home Office,2025-05-22
+C026,Linda Tan,North,Corporate,2025-11-19
+C027,Siti Nair,South,Home Office,2025-04-16
+C028,Siti Tan,East,Consumer,2025-07-22
+C029,Farah Tan,East,Home Office,2025-07-13
+C030,Eli Koh,South,Corporate,2025-01-04
+C031,Marcus Wong,North,Corporate,2025-11-12
+C032,Aisha Rahman,West,Corporate,2025-11-10
+C033,Oscar Raj,North,Corporate,2025-08-19
+C034,Tan Hassan,South,Home Office,2025-09-07
+C035,Nurul Chew,East,Corporate,2025-10-08
+C036,Chen Ahmad,West,Consumer,2025-04-21
+C037,Farah Lim,North,Corporate,2025-11-07
+C038,Priya Rahman,South,Home Office,2025-09-07
+C039,Queenie Tan,South,Home Office,2025-03-13
+C040,Imran Aminah,West,Consumer,2025-07-10
+C041,Farah Chong,South,Corporate,2025-08-16
+C042,Nurul Lee,West,Consumer,2025-06-17
+C043,Priya Lau,North,Home Office,2025-09-26
+C044,Imran Abdullah,South,Consumer,2025-01-03
+C045,Oscar Raj,West,Home Office,2025-11-06
+C046,Aisha Chong,South,Corporate,2025-09-22
+C047,Siti Ahmad,South,Consumer,2025-10-23
+C048,Imran Ahmad,South,Home Office,2025-05-19
+C049,Imran Ahmad,South,Consumer,2025-05-04
+C050,Nurul Hassan,North,Home Office,2025-01-25
+C051,Linda Hassan,North,Home Office,2025-06-09
+C052,Siti Wong,East,Corporate,2025-03-09
+C053,Imran Wong,North,Corporate,2025-05-14
+C054,Aisha Lim,North,Consumer,2025-01-10
+C055,Dina Abdullah,East,Corporate,2025-08-20
+C056,Tan Lim,West,Corporate,2025-10-07
+C057,Tan Lau,West,Home Office,2025-02-22
+C058,Linda Koh,East,Corporate,2025-05-27
+C059,Linda Lim,West,Consumer,2025-05-23
+C060,Kumar Lee,North,Corporate,2025-07-11
