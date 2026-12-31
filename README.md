@@ -20,13 +20,13 @@ Reduce the Electronics return rate from 15.28% to below 12% within six months th
 Responsible team: Sales and Operations teams, with the Quality Control team monitoring return rates and corrective actions
 
 ## Data quality
-· 6 blank rows removed: Prevented incomplete records from affecting analysis.
-· 15 duplicate orders removed: Prevented double-counting of orders and revenue.
-· 12 orders with zero or negative quantities: Excluded to avoid inaccurate sales calculations.
-· 5 unknown products: Limited accurate product-level revenue and performance analysis.
-· 8 unknown customers: Reduced customer-level sales visibility.
-· $6,190 Unknown region revenue (1.6%): Affected regional revenue comparisons.
-· Inconsistent dates, discount scales, IDs, channel and status formats: Corrected to ensure accurate date-based, discount, customer, product and sales analysis.
+- 6 blank rows removed: Prevented incomplete records from affecting analysis.
+- 15 duplicate orders removed: Prevented double-counting of orders and revenue.
+- 12 orders with zero or negative quantities: Excluded to avoid inaccurate sales calculations.
+- 5 unknown products: Limited accurate product-level revenue and performance analysis.
+- 8 unknown customers: Reduced customer-level sales visibility.
+- $6,190 Unknown region revenue (1.6%): Affected regional revenue comparisons.
+- Inconsistent dates, discount scales, IDs, channel and status formats: Corrected to ensure accurate date-based, discount, customer, product and sales analysis.
 
 ## Repository contents
 - `data/` raw workbook, the SQL script that builds the database, and CSV exports
